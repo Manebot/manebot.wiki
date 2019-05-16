@@ -1,4 +1,4 @@
-**Manebot**, has several basic concepts to facilitate its general operation as a chatbot.  Since the core Manebot engine doesn't "know" about platform-specific features like guilds in Discord, or individual servers in Teamspeak, it's crucial that Manebot has a way to represent these features in a platform-agnostic way.
+**Manebot** has several basic concepts to facilitate its general operation as a chatbot.  Since the core Manebot engine doesn't "know" about platform-specific features like guilds in Discord, or individual servers in Teamspeak, it's crucial that Manebot has a way to represent these features in a platform-agnostic way.
 
 ## Entity
 
