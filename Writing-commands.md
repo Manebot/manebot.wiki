@@ -4,6 +4,8 @@
 
 In Manebot, all commands start with a **label**.  Think of this like a binary name in the traditional operating system command sense, like _cd_, _ls_, or _dir_.  An example of the labels of built-in commands in Manebot might be _user_, _plugin_, etc.
 
+Note that command labels can be _aliased_ to other labels by you and/or your end-users.  Therefore, it is best to write commands as specifically as possible, and avoid writing short-hands like ".h", ".f", and so forth, as these can compete with other plugins.
+
 Everything that follows a label is processed by an implementation of the **CommandExecutor** interface.  Command executors provide the basic interactivity for a specific command definition, which they encapsulate.  Namely, command executors can provide _help_ lines (ingested by the _.help_ command), a basic description, and command execution routines themselves.  Implementing the CommandExecutor interface means you are having to provide these functions by hand.
 
 Several options exist to define a command, however, that do not require you to implement CommandExecutor directly.
