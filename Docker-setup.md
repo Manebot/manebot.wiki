@@ -1,18 +1,4 @@
-<p align="center">
-  <img height="128" src="https://github.com/Manevolent/manebot/raw/master/manebot.png">
-  <br/>
-  <a href="https://discord.gg/qJPzQX3"><img height="28" src="https://img.shields.io/discord/563010101254815776.svg?label=Discord&logo=discord&style=for-the-badge"></a> <img height="28" src="https://img.shields.io/github/issues/manevolent/manebot.svg?style=for-the-badge">
-</p>
-
-GitHub: https://github.com/Manevolent/manebot
-
-**Manebot** is a a plugin-based chatbot framework in Java, supporting a variety of *chat platforms*. The goal of this project is to provide a multi-platform API for both developers and community leads to offer cool, automated features across all their online communities at the same time.
-
-Do you have a community, such a Discord server, Skype group, IRC, and/or Teamspeak 3 server? Manebot can provide you with a platform to host an automated bot system across all of your platforms that your community exists on. It's easy to run, and has a docker container to get started quickly. Manebot comes with a command-line interface that allows you to set up and configure your bot from scratch with no other dependencies and without messing around with files.
-
-# Docker
-
-To run Manebot, simply use this Docker image to get started. Manebot requires a database as well, so make sure you supply a JDBC connection URL for a database server.
+To run Manebot, simply use our Docker image to get started. Manebot requires a database as well, so make sure you supply a JDBC connection URL for a database server.
 
 ```
 docker run -e database.hibernate.connection.url=jdbc:postgresql://host/database manevolent/manebot
@@ -25,7 +11,7 @@ You can save yourself some time by running Manebot as a **Docker stack**, which 
 #### Compose a stack
 
 Save the following as `docker-compose.yml`:
-https://github.com/Manevolent/manebot-docker/blob/master/docker-compose.yml
+https://github.com/manebot/manebot/blob/master/docker-compose.yml
 
 #### Run the stack
 
@@ -86,11 +72,11 @@ Once your Docker container is up and running, getting started with Manebot is su
 75/root console> (type your command here!)
 ```
 
-For a list of built-in commands that are available to you at this point, see: https://github.com/Manevolent/manebot/wiki/Built-in-Commands
+For a list of built-in commands that are available to you at this point, see: https://github.com/manebot/manebot/wiki/Built-in-Commands
 
 You should be able to get up and running with a simple bot on your favorite platforms just with this console.
 
-If you don't want to deal with a terminal, and would rather set up your bot on something like Discord, you can do that.  All you have to do is install the **Discord** plugin, then set the *token* property on that plugin. Plugins are configurable, and support various properties that pertain to their needs. For a list of properties that Discord supports, see the plugin's GitHub page: https://github.com/Manevolent/manebot-discord
+If you don't want to deal with a terminal, and would rather set up your bot on something like Discord, you can do that.  All you have to do is install the **Discord** plugin, then set the *token* property on that plugin. Plugins are configurable, and support various properties that pertain to their needs. For a list of properties that Discord supports, see the plugin's GitHub page: https://github.com/manebot/discord
 
 ```
 75/root console> plugin install discord
