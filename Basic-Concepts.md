@@ -57,6 +57,7 @@ Chats can be grouped together into Communities, but not all platforms support th
 Examples of Communities:
 * Guilds in Discord
 * Servers in Teamspeak
+* Homeservers in Matrix
 
 ### Platform User
 
