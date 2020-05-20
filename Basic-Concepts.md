@@ -8,9 +8,20 @@
 
 **Users** are the fundamental rights-based access object in Manebot.  Users are associated to corresponding *Platform users* (like your Discord account) through the *registration* system.  In most platforms, the default behavior is to run `register` to register your platform account to a brand new Manebot account, or `register tom` if you want to ask the Manebot user `tom` if it's okay you connect your platform account to their Manebot account. All they have to do is run `confirm` from a place/platform where they've already run `register` before.
 
+### Conversation
+
+**Conversations** are supplemental security objects that represent a permission object with a list of *permissions* that is shared among the members in the conversation.  For example, 
+* Assume Alice and Bob are both in a conversation together
+* Assume that conversation has a permission `something.permission` added to it
+* John isn't in that conversation, or doesn't have rights to send messages on the chat (i.e. Discord channel) that the conversation is hosted on.
+
+Then, any commands Alice and Bob run in the given conversation are *granted* `something.permission`.  John, however, cannot run any commands with that permission as he is not in that conversation, and cannot send messages into it.
+
 ### Group
 
 Like most rights-access security systems, Manebot has a basic Group system that allows you to assign Manebot Users to Groups. You can give Groups special permissions, like moderation rights.
+
+User to group assignment is a many-to-many relationship; a single user can be a member of multiple groups.
 
 ## Plugin
 
